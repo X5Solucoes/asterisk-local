@@ -1,0 +1,7 @@
+services:
+  asterisk:
+    image: xcontact/asterisk-local:v1
+    command: asterisk -fvvvvvvv
+    network_mode: host
+    volumes:
+      - ./config:/etc/asterisk
